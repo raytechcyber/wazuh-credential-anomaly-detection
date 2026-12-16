@@ -83,7 +83,8 @@ Src Port: 39781
 User: marlinspike
 ```
 
-![Custom rule 100010 firing](screenshots/rule-100010-alert.png)
+![Custom rule 100010 firing - part 1](screenshots/rule-100010-alert-1.png)
+![Custom rule 100010 firing - part 2](screenshots/rule-100010-alert-2.png)
 
 This confirms the custom rule successfully distinguishes a legitimate login from an
 anomalous one using the exact same valid credentials, demonstrating detection based
